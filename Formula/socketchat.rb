@@ -3,22 +3,22 @@ class Socketchat < Formula
   homepage "https://socketchat.org"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sachio222/socketchat/releases/download/v0.6.2/socketchat-aarch64-apple-darwin.tar.xz"
-      sha256 "9ddad1d09bd0629cfb9d2b1ded3eddb8a5fb412fd105ee6eebe5f6a22b253716"
+      url "https://github.com/sachio222/socketchat/releases/download/v0.7.0/socketchat-aarch64-apple-darwin.tar.xz"
+      sha256 "8e4cb21b137d61e80b90dff3dac00cfb240b6d167c92ca4e3dd9e138b2cfe438"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sachio222/socketchat/releases/download/v0.6.2/socketchat-x86_64-apple-darwin.tar.xz"
-      sha256 "42e64440ec75e9fccec2afe66ef9fe8396472b7e82d22474c14fa5102a43d415"
+      url "https://github.com/sachio222/socketchat/releases/download/v0.7.0/socketchat-x86_64-apple-darwin.tar.xz"
+      sha256 "e152d90e0763453b52f3a7541564d54cd3019517b327860e283ce254b3092c2f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sachio222/socketchat/releases/download/v0.6.2/socketchat-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "35848766a33ecc6baf8dbd6d66830db821318b1be090b8e0b92335bc76ffaf99"
+      url "https://github.com/sachio222/socketchat/releases/download/v0.7.0/socketchat-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3a1a9f38cfe40cd28459a0ab405ae1126e353ac85fccdcb8fb68d32cf88b707f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sachio222/socketchat/releases/download/v0.6.2/socketchat-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1fa3c70802e562094eba1dd93f651250141a1d0fdb29013e8aeed5b442425072"
+      url "https://github.com/sachio222/socketchat/releases/download/v0.7.0/socketchat-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c0d868ad65a3a389d225935d9ed4ec844d7b6427b529f32d5a3f28b675ad6b3b"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
